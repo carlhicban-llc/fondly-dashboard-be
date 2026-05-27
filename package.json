@@ -1,0 +1,19 @@
+{
+  "name": "fondly-dashboard-be",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Backend functions for the Fondly dashboard (metric rollups).",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "logs": "firebase functions:log --only dashboardRollupCron,dashboardRecomputeAllRollups,dashboardRecomputeAccountRollup",
+    "deploy": "firebase deploy --only functions:dashboard",
+    "serve": "firebase emulators:start --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.0.1"
+  }
+}
